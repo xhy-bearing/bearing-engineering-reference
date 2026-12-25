@@ -1,0 +1,15 @@
+{
+  "dataset": "Excavator Swing Bearing (Slewing Ring) Fitment Verification Checklist",
+  "source": "https://xhy-bearing.com/komatsu-excavator-swing-bearing-cross-reference/",
+  "maintainer": "XHY Bearing (Shanghai Xinghuiyuan Trading Co., Ltd.)",
+  "disclaimer": "Machine brand names (e.g., Komatsu, Caterpillar/CAT) are trademarks of their respective owners. Aftermarket China-made replacement compatibility reference only — not OEM or authorised distributorship.",
+  "checks": [
+    { "field": "Machine & serial number", "record": "Full model + serial prefix/range", "purpose": "Separates mid-production design changes" },
+    { "field": "Reference part number", "record": "Complete stamped or parts-book number", "purpose": "Speeds initial lookup without dropped suffixes" },
+    { "field": "OD & bore (ID)", "record": "Measured in mm across two perpendicular axes", "purpose": "Confirms housing seat and clearance" },
+    { "field": "Overall height (H)", "record": "Inner ring, outer ring, and total height", "purpose": "Prevents pinion/seal interference" },
+    { "field": "Mounting holes & PCD", "record": "Bolt-circle diameter, hole count, tapped vs. through thread", "purpose": "Primary cause of non-fitting replacements" },
+    { "field": "Gear geometry", "record": "Internal/external/gearless, tooth count (Z), module (m)", "purpose": "Ensures proper backlash with swing pinion" },
+    { "field": "Seals & lubrication", "record": "Lip seal layout, grease port count & thread size", "purpose": "Protects raceways from mud and washout" }
+  ]
+}
