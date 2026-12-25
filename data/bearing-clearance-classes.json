@@ -1,0 +1,38 @@
+{
+  "dataset": "Radial Internal Bearing Clearance Classes (C2 to C5)",
+  "source": "https://xhy-bearing.com/bearing-clearance-c2-cn-c3-c4-c5/",
+  "maintainer": "XHY Bearing (Shanghai Xinghuiyuan Trading Co., Ltd.)",
+  "note": "Qualitative reference guide. Verify exact micron clearance values against the quoted bearing standard/datasheet (ISO 5753).",
+  "classes": [
+    {
+      "code": "C2",
+      "relative_play": "Smaller than Normal (CN)",
+      "rationale": "Low-temperature, light-fit precision shafts requiring minimal play",
+      "typical_applications": ["Low-speed precision instruments", "Lightly loaded mechanisms"]
+    },
+    {
+      "code": "CN",
+      "relative_play": "Normal baseline (usually unmarked on designation)",
+      "rationale": "Moderate loads, standard shaft/housing fits, small ring-to-ring temperature delta",
+      "typical_applications": ["General machinery", "Light conveyors", "Standard pumps"]
+    },
+    {
+      "code": "C3",
+      "relative_play": "Greater than Normal (CN)",
+      "rationale": "Compensates for tighter shaft press fits and higher inner-ring operating temperature",
+      "typical_applications": ["Electric motors", "Gearboxes", "Centrifugal pumps", "Compressors", "Fans"]
+    },
+    {
+      "code": "C4",
+      "relative_play": "Greater than C3",
+      "rationale": "Large inner-to-outer ring temperature differential and heavy interference fits",
+      "typical_applications": ["Vibrating screens", "Hot blowers", "Kiln/foundry fans", "Heavy reducers"]
+    },
+    {
+      "code": "C5",
+      "relative_play": "Greater than C4",
+      "rationale": "Severe thermal expansion or specialized heavy-industry clearances",
+      "typical_applications": ["Steel mill rolls", "Drying cylinders", "Extreme high-temperature equipment"]
+    }
+  ]
+}
