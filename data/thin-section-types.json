@@ -1,0 +1,34 @@
+{
+  "dataset": "Thin-Section Ball Bearing Contact Types (Type C vs. A vs. X)",
+  "source": "https://xhy-bearing.com/thin-section-bearing-type-c-a-x/",
+  "maintainer": "XHY Bearing (Shanghai Xinghuiyuan Trading Co., Ltd.)",
+  "types": [
+    {
+      "code": "C",
+      "name": "Radial Contact",
+      "raceway": "Deep groove radial raceway",
+      "primary_loads": "Radial loads plus light bidirectional axial thrust",
+      "moment_rigidity": "Low to moderate",
+      "friction_speed": "Lowest friction / highest speed potential",
+      "typical_applications": ["Optical mounts", "Encoders", "Aerospace gimbals", "Light rotary stages"]
+    },
+    {
+      "code": "A",
+      "name": "Angular Contact",
+      "raceway": "Single-side thrust shoulder",
+      "primary_loads": "High unidirectional axial + radial load (pair DB/DF for bidirectional)",
+      "moment_rigidity": "High when mounted as a preloaded matched pair",
+      "friction_speed": "Low to moderate (preload-dependent)",
+      "typical_applications": ["Radar pedestals", "Precision indexers", "Paired robotic joints"]
+    },
+    {
+      "code": "X",
+      "name": "Four-Point Contact",
+      "raceway": "Gothic-arch four-point contact raceway",
+      "primary_loads": "Combined radial, bidirectional axial, and overturning moment in one ring",
+      "moment_rigidity": "High for a single compact ring",
+      "friction_speed": "Higher friction under pure radial load",
+      "typical_applications": ["Compact robotic wrists", "Turntables", "Medical scanners"]
+    }
+  ]
+}
