@@ -1,0 +1,15 @@
+{
+  "dataset": "Keyless Locking Assembly Cross-Reference Checklist",
+  "source": "https://xhy-bearing.com/locking-assembly-cross-reference-guide/",
+  "maintainer": "XHY Bearing (Shanghai Xinghuiyuan Trading Co., Ltd.)",
+  "disclaimer": "Third-party series names remain trademarks of their respective owners, referenced solely for cross-reference context.",
+  "checks": [
+    { "item": "Shaft bore & hub OD (d x D)", "verify": "Metric vs. inch nominal size & tolerance class", "risk_if_ignored": "Unit will not seat or cannot build friction grip" },
+    { "item": "Contact & total widths (L, L1, L2)", "verify": "Sleeve length and overall height incl. screw heads", "risk_if_ignored": "Interference with bearings, covers, or gears" },
+    { "item": "Self-centering behavior", "verify": "Single vs. double taper; axial shift on tightening", "risk_if_ignored": "Runout or axial hub misalignment" },
+    { "item": "Flange design", "verify": "Flanged vs. flangeless flush mounting", "risk_if_ignored": "Hub slides axially or flange hits housing" },
+    { "item": "Locking screws & grade", "verify": "Thread size, property class, count, release threads", "risk_if_ignored": "Insufficient clamping force or hard disassembly" },
+    { "item": "Torque (Mt) & axial force (Fax)", "verify": "Meets or exceeds original rated capacity", "risk_if_ignored": "Slipping under peak or reversing loads" },
+    { "item": "Surface pressures (pW / pN)", "verify": "Safe vs. hollow shaft or cast-iron hub wall thickness", "risk_if_ignored": "Hollow shaft collapse or cracked cast-iron hub" }
+  ]
+}
