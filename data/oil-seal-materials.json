@@ -1,0 +1,41 @@
+{
+  "dataset": "Radial Shaft Oil Seal Lip Materials (NBR vs. FKM vs. PTFE)",
+  "source": "https://xhy-bearing.com/nbr-vs-fkm-vs-ptfe-oil-seals/",
+  "maintainer": "XHY Bearing (Shanghai Xinghuiyuan Trading Co., Ltd.)",
+  "disclaimer": "Typical industrial compound reference ranges only. Verify exact limits against the part datasheet. Viton is a trademark of its respective owner.",
+  "materials": [
+    {
+      "code": "NBR",
+      "name": "Nitrile Butadiene Rubber",
+      "typical_temp_c": "-40 to +100 (short peaks ~+120)",
+      "mineral_oils": "Excellent",
+      "synthetic_oils_fuels": "Limited",
+      "dry_running": "Poor",
+      "surface_speed": "Low to moderate",
+      "runout_tolerance": "Very good (flexible lip)",
+      "cost_tier": "Economy"
+    },
+    {
+      "code": "FKM",
+      "name": "Fluoroelastomer (e.g., Viton*)",
+      "typical_temp_c": "-20 to +200",
+      "mineral_oils": "Excellent",
+      "synthetic_oils_fuels": "Very good to excellent",
+      "dry_running": "Poor to limited",
+      "surface_speed": "Moderate to high",
+      "runout_tolerance": "Good (stiffer at low temp)",
+      "cost_tier": "Mid-range"
+    },
+    {
+      "code": "PTFE",
+      "name": "Polytetrafluoroethylene",
+      "typical_temp_c": "-200 to +260 (lip/carrier limits apply)",
+      "mineral_oils": "Excellent",
+      "synthetic_oils_fuels": "Broadly inert",
+      "dry_running": "Good (low friction)",
+      "surface_speed": "High",
+      "runout_tolerance": "Low (requires smooth, concentric shaft)",
+      "cost_tier": "Premium"
+    }
+  ]
+}
