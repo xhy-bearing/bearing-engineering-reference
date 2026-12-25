@@ -1,0 +1,36 @@
+{
+  "dataset": "Ball Screw Support Bearing Matched Arrangements (BSB / TAC / 7602)",
+  "source": "https://xhy-bearing.com/ball-screw-support-bearings-guide/",
+  "maintainer": "XHY Bearing (Shanghai Xinghuiyuan Trading Co., Ltd.)",
+  "note": "Do not substitute unmatched single bearings for factory-matched preloaded duplex/triplex sets.",
+  "arrangements": [
+    {
+      "code": "DB",
+      "name": "Back-to-Back Duplex",
+      "symbol": "<>",
+      "load_and_rigidity": "Bidirectional axial load + high overturning moment rigidity",
+      "best_for": "Fixed-end CNC screw supports with minimal misalignment"
+    },
+    {
+      "code": "DF",
+      "name": "Face-to-Face Duplex",
+      "symbol": "><",
+      "load_and_rigidity": "Bidirectional axial load, slightly lower moment stiffness, better misalignment tolerance",
+      "best_for": "Fixed-end supports where slight angular deflection occurs"
+    },
+    {
+      "code": "DT",
+      "name": "Tandem Duplex",
+      "symbol": "<<",
+      "load_and_rigidity": "Doubles unidirectional axial load capacity",
+      "best_for": "Vertical or heavy thrust-biased axes (pair against opposing unit)"
+    },
+    {
+      "code": "DBT / DFT / DBB",
+      "name": "Triplex / Quadruplex Matched Sets",
+      "symbol": "3-4 rings",
+      "load_and_rigidity": "Very high bidirectional axial rigidity and peak thrust capacity",
+      "best_for": "Heavy machining centers, injection molding drives, presses"
+    }
+  ]
+}
