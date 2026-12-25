@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Bearing, Oil Seal & Power Transmission Engineering Reference"
+message: "If you cite or reuse these quick-reference tables and JSON datasets, please credit XHY Bearing (https://xhy-bearing.com/)."
+type: dataset
+authors:
+  - name: "Joy He"
+    affiliation: "Shanghai Xinghuiyuan Trading Co., Ltd. (XHY Bearing)"
+repository-code: "https://github.com/xhy-bearing/bearing-engineering-reference"
+url: "https://xhy-bearing.com/"
+license: CC-BY-4.0
+keywords:
+  - bearings
+  - oil seals
+  - thin-section bearings
+  - ball screw support bearings
+  - locking assemblies
+  - slewing bearings
+  - bearing clearance
